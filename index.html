@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> teleport-bs</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.rtl.min.css"
+        integrity="sha512-4W9f7EnJgM33kD11Ux2XNF9DSpJ7LoQXCvBNhzKTorRSyjPHmjXhHMZMafIYqYvTNWahUk2ulNsarMMLDEv4zA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+    </style>
+
+</head>
+
+<body>
+
+    <header class="all-header">
+        <nav class="navbar navbar-expand-lg navbar-white bg-white p-0">
+            <div class="container  ps-lg-5">
+                <a class="navbar-brand  d-flex align-items-center" href="#">
+                    <img src="img/logoo.png" class="img-fluid" alt="logo">
+                </a>
+
+                <button class="navbar-toggler " type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                                Services
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Technologies</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Clients</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                                Our company
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Knowledge hub</a>
+                        </li>
+                        <li class="nav-item">
+                            <a id="color-blog" class="nav-link" href="#">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Carrer</a>
+                        </li>
+
+                        <li class="nav-item dropdown   px-lg-3 ">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                                EN
+                            </a>
+                        </li>
+
+                        <li class="nav-item  butn-gradient ms-1">
+                            <a class="nav-link d-flex align-items-center  justify-content-center fw-bold fs-7" href="#">
+                                CONTACT <i class="fa-solid fa-arrow-right-long mx-4"></i>
+
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <section class="header-bottom text-white">
+            <div class="container ps-3 pe-3">
+                <div class="d-flex align-items-center gap-3 pb-3 mb-4 border-bottom border-white border-opacity-25 ">
+                    <i class="fa-regular fa-house"></i>
+                    <span class="small text-uppercase " id="active">BUSINESS BLOG</span>
+                    <span class="small">/</span>
+                    <span class="small ">DOMINIK SAMOCIUK</span>
+                </div>
+
+                <div class="row align-items-center g-5">
+                    <div class="col-12 col-md-3">
+                        <img src="img/author.png" alt="my-pic" class="img-fluid rounded" />
+                    </div>
+                    <div class="col-12 col-md-9">
+                        <h3 class=" fw-bold mb-2">Dominik Samociuk</h3>
+                        <p class="my-3" id="rectangle">
+                            Information Security Manager at Future Processing
+                        </p>
+                        <p class=" small ">
+                            <span class="fw-bold">Dominik started as an independent security researcher and
+                                went through variety of roles in his professional
+                                carrier.</span>
+                            Combining his professional work with the constant search for new
+                            knowledge, he received a PhD in computer science. He is an
+                            author or co-author of more than 20 scientific as well as
+                            popular science articles and a holder of various certifications,
+                            e.g. CISSP, OSCP.
+                            <span class="fw-bold">He's constantly finding new challenges.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </header>
+    <main>
+
+
+        <section class="container py-5">
+            <div class="row row-cols-1 row-cols-md-3 g-5">
+                <div class="col">
+                    <div class="card h-100 article-card border-1 shadow-sm">
+                        <div class="position-relative">
+                            <img src="img/article1.png" class="card-img-top" alt="Blockchain">
+                            <span class="chain">BLOCKCHAIN</span>
+                        </div>
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold small py-2 ">The truth can be measured. Is it a myth, or is
+                                blockchain
+                                performance really that bad?</h6>
+                            <div class="d-flex align-items-center my-3">
+                                <img src="img/small-autor.png" class="img-fluid">
+
+                                <span class="small fw-medium d-block me-3 ">Dominik Samociuk</span>
+                            </div>
+                            <div class="card-meta d-flex justify-content-between align-items-center">
+                                <small class="text-muted">23 November 2022 <img src="img/clock.png"> 5 min
+                                    read</small>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-white border-0 pb-4 d-flex justify-content-end">
+                            <a href="#" class="d-flex align-items-center read-link">
+                                READ THE FULL ARTICLE <i class="fa-solid fa-arrow-right-long mx-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 article-card border-1 shadow-sm">
+                        <div class="position-relative">
+                            <img src="img/article2.png" class="card-img-top" alt="Blockchain">
+                            <span class="chain">BLOCKCHAIN</span>
+                        </div>
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold small py-2 ">The truth can be measured. Is it a myth, or is
+                                blockchain
+                                performance really that bad?</h6>
+                            <div class="d-flex align-items-center my-3">
+                                <img src="img/small-autor.png" class="img-fluid">
+
+                                <span class="small fw-medium d-block me-3 ">Dominik Samociuk</span>
+                            </div>
+                            <div class="card-meta d-flex justify-content-between align-items-center">
+                                <small class="text-muted">23 November 2022 <img src="img/clock.png"> 5 min
+                                    read</small>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-white border-0 pb-4 d-flex justify-content-end">
+                            <a href="#" class="d-flex align-items-center read-link">
+                                READ THE FULL ARTICLE <i class="fa-solid fa-arrow-right-long mx-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 article-card border-1 shadow-sm">
+                        <div class="position-relative">
+                            <img src="img/article3.png" class="card-img-top" alt="Blockchain">
+                            <span class="chain">BLOCKCHAIN</span>
+                        </div>
+                        <div class="card-body">
+                            <h6 class="card-title fw-bold small py-2 ">The truth can be measured. Is it a myth, or is
+                                blockchain
+                                performance really that bad?</h6>
+                            <div class="d-flex align-items-center my-3">
+                                <img src="img/small-autor.png" class="img-fluid">
+
+                                <span class="small fw-medium d-block me-3 ">Dominik Samociuk</span>
+                            </div>
+                            <div class="card-meta d-flex justify-content-between align-items-center">
+                                <small class="text-muted">23 November 2022 <img src="img/clock.png"> 5 min
+                                    read</small>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-white border-0 pb-4 d-flex justify-content-end">
+                            <a href="#" class="d-flex align-items-center read-link">
+                                READ THE FULL ARTICLE <i class="fa-solid fa-arrow-right-long mx-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+            </div>
+            </div>
+            </div>
+        </section>
+        <section class="py-5">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-4 the-title">Let's talk</h2>
+                <p class="text-center fw-semibold mb-1">
+                    Need more details about the Consulting Services we offer?<br />
+                </p>
+                <p class="text-center text-secondary mb-4">
+                    Leave your contact details and we'll get back to you with answers.
+                </p>
+
+                <form class="row g-3">
+                    <div class="col-12 col-md-6">
+                        <label for="name" class="form-label">Name*</label>
+                        <input type="text" id="name" class="form-control rounded-pill" required />
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <label for="surname" class="form-label">Surname*</label>
+                        <input type="text" id="surname" class="form-control rounded-pill" required />
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <label for="phone" class="form-label">Phone number</label>
+                        <input type="tel" id="phone" class="form-control rounded-pill" required />
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <label for="company" class="form-label">Company name</label>
+                        <input type="text" id="company" class="form-control rounded-pill" required />
+                    </div>
+
+                    <div class="col-12">
+                        <label for="email" class="form-label">Company e-mail address*</label>
+                        <input type="email" id="email" class="form-control rounded-pill" required />
+                    </div>
+
+                    <div class="col-12">
+                        <label for="idea" class="form-label">Describe your idea*</label>
+                        <input type="text" id="idea" class="form-control rounded-pill" required />
+                    </div>
+
+                    <div class="col-12 d-flex flex-wrap align-items-center gap-3">
+                        <span class="form-label mb-0">Do you need NDA first?</span>
+                        <div class="form-check form-check-inline mb-0">
+                            <input class="form-check-input" type="radio" name="nda" id="nda-yes" />
+                            <label class="form-check-label" for="nda-yes">Yes</label>
+                        </div>
+                        <div class="form-check form-check-inline mb-0">
+                            <input class="form-check-input" type="radio" name="nda" id="nda-no" checked />
+                            <label class="form-check-label" for="nda-no">No</label>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-8">
+                        <p class="small text-secondary mb-0">
+                            I understand that my personal data given in the contact form
+                            above will be processed for purposes of answering my inquiry and
+                            for any further correspondence regarding this inquiry. The
+                            controller of my personal data is Future Processing. For more
+                            information, see our
+                            <a href="#" class="link-warning">Privacy Policy</a>.
+                        </p>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <button type="submit" class="btn butn-gradient butn-shadow  text-white w-75 fw-bold">
+                            SEND MESSAGE
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <!-- ******************************footer*************************** -->
+    <footer class="footer-ground mt-5">
+        <div class="container pt-5">
+            <div class="row">
+                <div class="col-md-2  mb-4 ">
+                    <h6 class="footer-title fw-bold ">SITE MAP</h6>
+                    <ul class="list-unstyled footer-links ">
+                        <li><a href="#">Homepage</a></li>
+                        <li><a href="#">Software Services</a></li>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">How we deliver</a></li>
+                        <li><a href="#">Clients</a></li>
+                        <li><a href="#">Knowledge Hub</a></li>
+                        <li><a href="#">Business Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2 mb-4 ">
+                    <h6 class="footer-title  fw-bold  ">OUR INITIATIVES</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Partner Channel</a></li>
+                        <li><a href="#">Startnearshoring</a></li>
+                        <li><a href="#">Healthcare Services</a></li>
+                        <li><a href="#">Sens.AI</a></li>
+                        <li><a href="#">Cardio 4D</a></li>
+                        <li><a href="#">IT Insights</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4 ">
+                    <h6 class="footer-title fw-bold ">COMPANY</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Career</a></li>
+                        <li><a href="#">Contact with PR</a></li>
+                        <li><a href="#">Going green</a></li>
+                        <li><a href="#">Information for shareholders</a></li>
+                    </ul>
+                </div>
+
+                <div class=" col-md-5 ">
+                    <div class="contact-card ">
+                        <div class="p-4 ">
+                            <small class=" send d-block mb-3 fw-bold">SEND AN EMAIL</small>
+                            <h5 class=" fw-bold mb-1 fs-5 text-white">sales@future-processing.com</h5>
+                            <a href="#" class="text-link small  mb-2 fw-bold" style="font-size: 0.75rem;">copy to
+                                clipboard</a>
+
+                            <h4 class="text-white mt-4 fw-bold mb-0">+44 845 805 74 <span
+                                    class="text-link fs-6 fw-normal">....view</span></h4>
+                        </div>
+                        <a href="#" class="orange-form-link">
+                            USE CONTACT FORM
+                            <i class="fa-solid fa-arrow-right-long mx-5"></i>
+                        </a>
+                    </div>
+
+                    <div class=" social-links mt-4 d-flex justify-content-start align-items-center">
+                        <span class="text-white small fw-bold me-3" style="font-size: 0.7rem;">FOLLOW US ON:</span>
+                        <a href="#"><i class=" img-fluid fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class=" img-fluid fab fa-twitter"></i></a>
+                        <a href="#"><i class="img-fluid fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="img-fluid fab fa-behance"></i></a>
+                        <a href="#"><i class="img-fluid fab fa-youtube"></i></a>
+                        <a href="#"><i class="img-fluid fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="border-secondary mt-5 mb-5 opacity-25">
+
+            <div class="row pb-5">
+                <div class="col-md-3 border-start border-secondary border-opacity-25">
+                    <img src="img/building.png" class="img-fluid rounded mb-3 grayscale">
+                    <h6 class="text-white small fw-bold mt-3">Headquarters: Poland</h6>
+                    <p class="text-light small mb-1">ul. Bojkowska 37a,</p>
+                    <p class=" text-light small">44-100 Gliwice</p>
+                    <a href="#" class="text-link  small  fw-bold">Google maps <span class="ms-1">↘</span></a>
+                </div>
+
+                <div class="col-md-9 pe-md-5">
+                    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                        <div class="col">
+                            <h6 class="text-white small fw-bold">Poland</h6>
+                            <p class="text-white small mb-1">ul. Łużycka 3c,</p>
+                            <p class="text-white small">81-537 Gdynia</p>
+                            <a href="#" class="text-link small  fw-bold">Google maps <span class="ms-1">↘</span></a>
+                        </div>
+                        <div class="col">
+                            <h6 class="text-white small fw-bold">Poland</h6>
+                            <p class="text-white small mb-1">ul. Łużycka 3c,</p>
+                            <p class="text-white small">81-537 Gdynia</p>
+                            <a href="#" class="text-link small  fw-bold">Google maps <span class="ms-1">↘</span></a>
+                        </div>
+                        <div class="col">
+                            <h6 class="text-white small fw-bold">Poland</h6>
+                            <p class="text-white small mb-1">ul. Łużycka 3c,</p>
+                            <p class="text-white small">81-537 Gdynia</p>
+                            <a href="#" class="text-link small  fw-bold">Google maps <span class="ms-1">↘</span></a>
+                        </div>
+                        <div class="col">
+                            <h6 class="text-white small fw-bold">Poland</h6>
+                            <p class="text-white small mb-1">ul. Łużycka 3c,</p>
+                            <p class="text-white small">81-537 Gdynia</p>
+                            <a href="#" class="text-link small  fw-bold">Google maps <span class="ms-1">↘</span></a>
+                        </div>
+                        <div class="col">
+                            <h6 class="text-white small fw-bold">Poland</h6>
+                            <p class="text-white small mb-1">ul. Łużycka 3c,</p>
+                            <p class="text-white small">81-537 Gdynia</p>
+                            <a href="#" class="text-link small  fw-bold">Google maps <span class="ms-1">↘</span></a>
+                        </div>
+                        <div class="col">
+                            <h6 class="text-white small fw-bold">Poland</h6>
+                            <p class="text-white small mb-1">ul. Łużycka 3c,</p>
+                            <p class="text-white small">81-537 Gdynia</p>
+                            <a href="#" class="text-link small fw-bold">Google maps <span class="ms-1">↘</span></a>
+                        </div>
+                        <div class="col">
+                            <h6 class="text-white small fw-bold">Poland</h6>
+                            <p class="text-white small mb-1">ul. Łużycka 3c,</p>
+                            <p class="text-white small">81-537 Gdynia</p>
+                            <a href="#" class="text-link small  fw-bold">Google maps <span class="ms-1">↘</span></a>
+                        </div>
+                        <div class="col">
+                            <h6 class="text-white small fw-bold">United Kingdom</h6>
+                            <p class="text-white small mb-1">18 Soho Square London,</p>
+                            <p class="text-white small">W1D 3QL, GBR</p>
+                            <a href="#" class="text-link small  fw-bold">Google maps <span class="ms-1">↘</span></a>
+                        </div>
+                        <div class="col">
+                            <h6 class="text-white small fw-bold">Germany</h6>
+                            <p class="text-white small mb-1">Erkrather Straße 401,</p>
+                            <p class="text-white small">D-40231 Düsseldorf</p>
+                            <a href="#" class="text-link small  fw-bold">Google maps <span class="ms-1">↘</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class=" text-center bg-white">
+            <p class="mb-0 small text-dark">
+                © Future Processing. All rights reserved. |
+                <a href="#" class="text-link">Cookies</a> |
+                <a href="#" class="text-link">Privacy policy</a>
+            </p>
+        </div>
+
+
+    </footer>
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.min.js"
+        integrity="sha512-nKXmKvJyiGQy343jatQlzDprflyB5c+tKCzGP3Uq67v+lmzfnZUi/ZT+fc6ITZfSC5HhaBKUIvr/nTLCV+7F+Q=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js"
+        integrity="sha512-6BTOlkauINO65nLhXhthZMtepgJSghyimIalb+crKRPhvhmsCdnIuGcVbR5/aQY2A+260iC1OPy1oCdB6pSSwQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+
+</body>
+
+</html>
